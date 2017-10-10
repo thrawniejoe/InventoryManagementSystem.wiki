@@ -6,6 +6,7 @@ The Program would use entity framework to handle interactions with the database 
 
 Features List:
 -Add/Remove Different types of assets for a company.
+
 -For Computer assets, be able to get Details on those systems.
 -Be able to manage Current and past Employees.
 -See what assets are assigned to employees.

@@ -5,6 +5,7 @@ My Proposal for this project is to create an Inventory Management System that ca
 The Program would use entity framework to handle interactions with the database and XAML to manage the styling and layout the of user interface.
 
 Features List:
+
 -Add/Remove Different types of assets for a company.
 
 -For Computer assets, be able to get Details on those systems.

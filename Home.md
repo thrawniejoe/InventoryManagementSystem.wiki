@@ -9,11 +9,19 @@ Features List:
 -Add/Remove Different types of assets for a company.
 
 -For Computer assets, be able to get Details on those systems.
+
 -Be able to manage Current and past Employees.
+
 -See what assets are assigned to employees.
+
 -Be able to setup an interactive map of offices and be able to click on those offices and see assets are assigned to them.
+
 -Have the ability to attach documentation to an asset
--Be able to quickly surplus an asset
--Be able to search for an asset by Employee, Office or AssetID#(An ID the Company Assigns to the Asset)
+
+-Be able to quickly surplus an asset.
+
+-Be able to search for an asset by Employee, Office or AssetID#(An ID the Company Assigns to the Asset).
+
 -See who last modified information on an asset
+
 -Get an Exit report of items assigned to a user that can be checked off when someone leaves the company.
